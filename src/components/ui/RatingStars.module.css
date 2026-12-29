@@ -1,0 +1,23 @@
+.wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--font-size-sm);
+}
+
+.stars {
+  display: inline-flex;
+  gap: 1px;
+  line-height: 1;
+}
+
+.star {
+  width: 15px;
+  height: 15px;
+  display: inline-block;
+}
+
+.count {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-xs);
+}
