@@ -1,0 +1,639 @@
+{
+  "categories": [
+    { "id": 1, "nom": "Maroquinerie", "slug": "maroquinerie" },
+    { "id": 2, "nom": "Céramique", "slug": "ceramique" },
+    { "id": 3, "nom": "Textile", "slug": "textile" },
+    { "id": 4, "nom": "Cosmétiques", "slug": "cosmetiques" }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "titre": "Sac en cuir tanné",
+      "categoryId": 1,
+      "description": "Sac besace en cuir de chèvre tanné végétal dans les tanneries traditionnelles de Fès. Bandoulière réglable et coutures renforcées à la main.",
+      "prix": 89000,
+      "stock": 6,
+      "note": 4.7,
+      "nbAvis": 23,
+      "images": [
+        "https://picsum.photos/seed/shoplite-1a/600/600",
+        "https://picsum.photos/seed/shoplite-1b/600/600",
+        "https://picsum.photos/seed/shoplite-1c/600/600"
+      ],
+      "creeLe": "2026-09-14"
+    },
+    {
+      "id": 2,
+      "titre": "Tajine décoratif",
+      "categoryId": 2,
+      "description": "Tajine en terre cuite peint à la main par les maâlems de Safi. Motifs géométriques traditionnels et vernis alimentaire sans plomb.",
+      "prix": 34900,
+      "stock": 12,
+      "note": 4.6,
+      "nbAvis": 38,
+      "images": [
+        "https://picsum.photos/seed/shoplite-2a/600/600",
+        "https://picsum.photos/seed/shoplite-2b/600/600",
+        "https://picsum.photos/seed/shoplite-2c/600/600"
+      ],
+      "creeLe": "2026-10-02"
+    },
+    {
+      "id": 3,
+      "titre": "Savon noir à l'argan",
+      "categoryId": 4,
+      "description": "Savon noir traditionnel enrichi à l'huile d'argan pure pressée à froid. Idéal pour le gommage au hammam et l'hydratation naturelle de la peau.",
+      "prix": 4500,
+      "stock": 0,
+      "note": 4.2,
+      "nbAvis": 51,
+      "images": [
+        "https://picsum.photos/seed/shoplite-3a/600/600",
+        "https://picsum.photos/seed/shoplite-3b/600/600"
+      ],
+      "creeLe": "2026-08-21"
+    },
+    {
+      "id": 4,
+      "titre": "Babouches berbères en cuir jaune",
+      "categoryId": 1,
+      "description": "Babouches cousues main en cuir souple de veau, semelle extérieure résistante et doublure respirante pour un confort quotidien.",
+      "prix": 22000,
+      "stock": 18,
+      "note": 4.5,
+      "nbAvis": 64,
+      "images": [
+        "https://picsum.photos/seed/shoplite-4a/600/600",
+        "https://picsum.photos/seed/shoplite-4b/600/600"
+      ],
+      "creeLe": "2026-10-11"
+    },
+    {
+      "id": 5,
+      "titre": "Portefeuille artisanal bicolore",
+      "categoryId": 1,
+      "description": "Portefeuille compact en cuir pleine fleur avec 6 emplacements cartes, compartiment billets et finition cirée à la cire d'abeille.",
+      "prix": 18500,
+      "stock": 4,
+      "note": 4.8,
+      "nbAvis": 19,
+      "images": [
+        "https://picsum.photos/seed/shoplite-5a/600/600",
+        "https://picsum.photos/seed/shoplite-5b/600/600"
+      ],
+      "creeLe": "2026-11-01"
+    },
+    {
+      "id": 6,
+      "titre": "Pouf marocain en cuir camel",
+      "categoryId": 1,
+      "description": "Pouf rond brodé main avec rosace centrale en fil de soie végétale. Livré non rembourré avec fermeture éclair dissimulée dessous.",
+      "prix": 65000,
+      "stock": 3,
+      "note": 4.9,
+      "nbAvis": 42,
+      "images": [
+        "https://picsum.photos/seed/shoplite-6a/600/600",
+        "https://picsum.photos/seed/shoplite-6b/600/600"
+      ],
+      "creeLe": "2026-09-25"
+    },
+    {
+      "id": 7,
+      "titre": "Ceinture tressée en cuir brun",
+      "categoryId": 1,
+      "description": "Ceinture en lanières de cuir naturel tressées à la main avec boucle en laiton vieilli. S'adapte facilement à toutes les tailles.",
+      "prix": 16000,
+      "stock": 14,
+      "note": 4.3,
+      "nbAvis": 27,
+      "images": [
+        "https://picsum.photos/seed/shoplite-7a/600/600",
+        "https://picsum.photos/seed/shoplite-7b/600/600"
+      ],
+      "creeLe": "2026-07-18"
+    },
+    {
+      "id": 8,
+      "titre": "Sac cabas cuir et raphia",
+      "categoryId": 1,
+      "description": "Alliance élégante du raphia tressé à Marrakech et d'anses longues en cuir véritable. Format généreux idéal pour la ville ou la plage.",
+      "prix": 42000,
+      "stock": 8,
+      "note": 4.6,
+      "nbAvis": 31,
+      "images": [
+        "https://picsum.photos/seed/shoplite-8a/600/600",
+        "https://picsum.photos/seed/shoplite-8b/600/600"
+      ],
+      "creeLe": "2026-10-20"
+    },
+    {
+      "id": 9,
+      "titre": "Trousse de voyage en cuir",
+      "categoryId": 1,
+      "description": "Trousse de toilette doublée coton imperméable avec poche intérieure zippée et poignée latérale solide.",
+      "prix": 27500,
+      "stock": 9,
+      "note": 4.4,
+      "nbAvis": 15,
+      "images": [
+        "https://picsum.photos/seed/shoplite-9a/600/600",
+        "https://picsum.photos/seed/shoplite-9b/600/600"
+      ],
+      "creeLe": "2026-08-05"
+    },
+    {
+      "id": 10,
+      "titre": "Cartable en cuir cognac",
+      "categoryId": 1,
+      "description": "Cartable vintage prévu pour un ordinateur portable 15 pouces, fermoirs en laiton et poches frontales pratiques.",
+      "prix": 119000,
+      "stock": 0,
+      "note": 4.9,
+      "nbAvis": 14,
+      "images": [
+        "https://picsum.photos/seed/shoplite-10a/600/600",
+        "https://picsum.photos/seed/shoplite-10b/600/600"
+      ],
+      "creeLe": "2026-11-12"
+    },
+    {
+      "id": 11,
+      "titre": "Étui à lunettes cuir gravé",
+      "categoryId": 1,
+      "description": "Étui rigide recouvert de cuir finement estampé de motifs zellige, intérieur velours doux anti-rayures.",
+      "prix": 9500,
+      "stock": 22,
+      "note": 4.1,
+      "nbAvis": 9,
+      "images": [
+        "https://picsum.photos/seed/shoplite-11a/600/600"
+      ],
+      "creeLe": "2026-06-30"
+    },
+    {
+      "id": 12,
+      "titre": "Bol en céramique bleu de Fès",
+      "categoryId": 2,
+      "description": "Bol profond façonné au tour et peint au pinceau fin dans le célèbre bleu cobalt de Fès. Compatible lave-vaisselle.",
+      "prix": 11000,
+      "stock": 25,
+      "note": 4.8,
+      "nbAvis": 47,
+      "images": [
+        "https://picsum.photos/seed/shoplite-12a/600/600",
+        "https://picsum.photos/seed/shoplite-12b/600/600"
+      ],
+      "creeLe": "2026-10-15"
+    },
+    {
+      "id": 13,
+      "titre": "Service à thé 6 verres et plateau",
+      "categoryId": 2,
+      "description": "Ensemble de verres peints à la main accompagnés d'un plateau en céramique assorti à bords festonnés.",
+      "prix": 48000,
+      "stock": 5,
+      "note": 4.7,
+      "nbAvis": 29,
+      "images": [
+        "https://picsum.photos/seed/shoplite-13a/600/600",
+        "https://picsum.photos/seed/shoplite-13b/600/600"
+      ],
+      "creeLe": "2026-09-19"
+    },
+    {
+      "id": 14,
+      "titre": "Vase amphore en grès brut",
+      "categoryId": 2,
+      "description": "Vase sculpté à la main dans l'argile naturelle du Rif, finition mate sablée et anses organiques.",
+      "prix": 32000,
+      "stock": 7,
+      "note": 4.5,
+      "nbAvis": 16,
+      "images": [
+        "https://picsum.photos/seed/shoplite-14a/600/600",
+        "https://picsum.photos/seed/shoplite-14b/600/600"
+      ],
+      "creeLe": "2026-11-05"
+    },
+    {
+      "id": 15,
+      "titre": "Assiette plate motifs amazighs",
+      "categoryId": 2,
+      "description": "Assiette de présentation diamètre 27 cm décorée de symboles géométriques inspirés de l'Atlas.",
+      "prix": 14500,
+      "stock": 16,
+      "note": 4.4,
+      "nbAvis": 33,
+      "images": [
+        "https://picsum.photos/seed/shoplite-15a/600/600"
+      ],
+      "creeLe": "2026-08-29"
+    },
+    {
+      "id": 16,
+      "titre": "Saladier émaillé vert émeraude",
+      "categoryId": 2,
+      "description": "Grand saladier familial en poterie de Tamegroute au vert émeraude profond et reflets artisanaux uniques.",
+      "prix": 29000,
+      "stock": 2,
+      "note": 4.9,
+      "nbAvis": 41,
+      "images": [
+        "https://picsum.photos/seed/shoplite-16a/600/600",
+        "https://picsum.photos/seed/shoplite-16b/600/600"
+      ],
+      "creeLe": "2026-10-28"
+    },
+    {
+      "id": 17,
+      "titre": "Tasse à café expresso (lot de 2)",
+      "categoryId": 2,
+      "description": "Duo de tasses à expresso et soucoupes assorties, terre cuite émaillée à la main aux nuances ocre et crème.",
+      "prix": 12500,
+      "stock": 20,
+      "note": 4.3,
+      "nbAvis": 22,
+      "images": [
+        "https://picsum.photos/seed/shoplite-17a/600/600"
+      ],
+      "creeLe": "2026-07-10"
+    },
+    {
+      "id": 18,
+      "titre": "Carafe à eau en argile fraîche",
+      "categoryId": 2,
+      "description": "Carafe traditionnelle poreuse permettant de garder l'eau naturellement fraîche sans réfrigération.",
+      "prix": 19500,
+      "stock": 11,
+      "note": 4.6,
+      "nbAvis": 18,
+      "images": [
+        "https://picsum.photos/seed/shoplite-18a/600/600"
+      ],
+      "creeLe": "2026-09-02"
+    },
+    {
+      "id": 19,
+      "titre": "Photophore ajouré terre cuite",
+      "categoryId": 2,
+      "description": "Lanterne de table finement percée projetant de délicates ombres arabesques à la lueur d'une bougie.",
+      "prix": 8500,
+      "stock": 0,
+      "note": 4.5,
+      "nbAvis": 36,
+      "images": [
+        "https://picsum.photos/seed/shoplite-19a/600/600"
+      ],
+      "creeLe": "2026-08-14"
+    },
+    {
+      "id": 20,
+      "titre": "Coupelle à épices triple compartiment",
+      "categoryId": 2,
+      "description": "Coupelle pratique avec trois compartiments séparés pour présenter sel, cumin et paprika à table.",
+      "prix": 13500,
+      "stock": 15,
+      "note": 4.2,
+      "nbAvis": 12,
+      "images": [
+        "https://picsum.photos/seed/shoplite-20a/600/600"
+      ],
+      "creeLe": "2026-10-08"
+    },
+    {
+      "id": 21,
+      "titre": "Plaid tissé main en coton et lin",
+      "categoryId": 3,
+      "description": "Grand jeté de lit ou de canapé 200x150 cm tissé sur métier traditionnel en bois avec franges nouées main.",
+      "prix": 54000,
+      "stock": 9,
+      "note": 4.8,
+      "nbAvis": 35,
+      "images": [
+        "https://picsum.photos/seed/shoplite-21a/600/600",
+        "https://picsum.photos/seed/shoplite-21b/600/600"
+      ],
+      "creeLe": "2026-10-22"
+    },
+    {
+      "id": 22,
+      "titre": "Coussin kilim motifs losanges",
+      "categoryId": 3,
+      "description": "Housse de coussin 45x45 cm tissée en laine et coton aux teintes naturelles terracotta, sable et indigo.",
+      "prix": 21000,
+      "stock": 14,
+      "note": 4.7,
+      "nbAvis": 28,
+      "images": [
+        "https://picsum.photos/seed/shoplite-22a/600/600",
+        "https://picsum.photos/seed/shoplite-22b/600/600"
+      ],
+      "creeLe": "2026-09-30"
+    },
+    {
+      "id": 23,
+      "titre": "Tapis berbère Azilal 120x180",
+      "categoryId": 3,
+      "description": "Tapis noué main en laine pure de mouton par une coopérative féminine du Haut Atlas. Pièce unique.",
+      "prix": 185000,
+      "stock": 2,
+      "note": 5.0,
+      "nbAvis": 17,
+      "images": [
+        "https://picsum.photos/seed/shoplite-23a/600/600",
+        "https://picsum.photos/seed/shoplite-23b/600/600"
+      ],
+      "creeLe": "2026-11-18"
+    },
+    {
+      "id": 24,
+      "titre": "Écharpe en soie de cactus",
+      "categoryId": 3,
+      "description": "Écharpe légère et brillante en sabra (soie végétale d'agave) teinte avec des pigments minéraux.",
+      "prix": 19000,
+      "stock": 17,
+      "note": 4.4,
+      "nbAvis": 44,
+      "images": [
+        "https://picsum.photos/seed/shoplite-24a/600/600"
+      ],
+      "creeLe": "2026-08-19"
+    },
+    {
+      "id": 25,
+      "titre": "Nappe brodée de Rabat (6 couverts)",
+      "categoryId": 3,
+      "description": "Nappe rectangulaire en lin blanc cassé ornée de fines broderies géométriques exécutées à l'aiguille.",
+      "prix": 46000,
+      "stock": 6,
+      "note": 4.6,
+      "nbAvis": 13,
+      "images": [
+        "https://picsum.photos/seed/shoplite-25a/600/600"
+      ],
+      "creeLe": "2026-09-08"
+    },
+    {
+      "id": 26,
+      "titre": "Fouta de hammam rayée bleu",
+      "categoryId": 3,
+      "description": "Serviette fouta 100% coton peigné ultra-absorbante, légère et rapide à sécher. Idéale spa, sport et voyage.",
+      "prix": 13000,
+      "stock": 30,
+      "note": 4.5,
+      "nbAvis": 62,
+      "images": [
+        "https://picsum.photos/seed/shoplite-26a/600/600"
+      ],
+      "creeLe": "2026-07-24"
+    },
+    {
+      "id": 27,
+      "titre": "Djellaba légère en lin naturel",
+      "categoryId": 3,
+      "description": "Djellaba coupe moderne en lin respirant avec sfifa artisanale discrète au col et aux poignets.",
+      "prix": 74000,
+      "stock": 4,
+      "note": 4.7,
+      "nbAvis": 21,
+      "images": [
+        "https://picsum.photos/seed/shoplite-27a/600/600"
+      ],
+      "creeLe": "2026-11-08"
+    },
+    {
+      "id": 28,
+      "titre": "Chemin de table tissé safran",
+      "categoryId": 3,
+      "description": "Chemin de table 180x35 cm en coton épais teint couleur safran chaud, finition pompons faits main.",
+      "prix": 17500,
+      "stock": 10,
+      "note": 4.2,
+      "nbAvis": 11,
+      "images": [
+        "https://picsum.photos/seed/shoplite-28a/600/600"
+      ],
+      "creeLe": "2026-06-22"
+    },
+    {
+      "id": 29,
+      "titre": "Tote bag toile brodé amazigh",
+      "categoryId": 3,
+      "description": "Sac shopping en toile de coton épaisse non blanchie avec broderie frontale colorée et poche interne.",
+      "prix": 11500,
+      "stock": 0,
+      "note": 4.3,
+      "nbAvis": 26,
+      "images": [
+        "https://picsum.photos/seed/shoplite-29a/600/600"
+      ],
+      "creeLe": "2026-10-03"
+    },
+    {
+      "id": 30,
+      "titre": "Couverture laine naturelle rayures",
+      "categoryId": 3,
+      "description": "Couverture chaude et moelleuse tissée dans la région de Khemisset avec rayures écru et anthracite.",
+      "prix": 82000,
+      "stock": 5,
+      "note": 4.8,
+      "nbAvis": 19,
+      "images": [
+        "https://picsum.photos/seed/shoplite-30a/600/600"
+      ],
+      "creeLe": "2026-11-15"
+    },
+    {
+      "id": 31,
+      "titre": "Huile d'argan cosmétique bio 100 ml",
+      "categoryId": 4,
+      "description": "Huile d'argan vierge première pression à froid, certifiée bio, en flacon verre ambré compte-gouttes.",
+      "prix": 18000,
+      "stock": 28,
+      "note": 4.9,
+      "nbAvis": 87,
+      "images": [
+        "https://picsum.photos/seed/shoplite-31a/600/600",
+        "https://picsum.photos/seed/shoplite-31b/600/600"
+      ],
+      "creeLe": "2026-11-10"
+    },
+    {
+      "id": 32,
+      "titre": "Eau florale de rose de Dadès",
+      "categoryId": 4,
+      "description": "Hydrolat pur obtenu par distillation à la vapeur des pétales de rose Damascena de Kelaat M'Gouna.",
+      "prix": 9000,
+      "stock": 35,
+      "note": 4.7,
+      "nbAvis": 54,
+      "images": [
+        "https://picsum.photos/seed/shoplite-32a/600/600"
+      ],
+      "creeLe": "2026-10-12"
+    },
+    {
+      "id": 33,
+      "titre": "Argile ghassoul pure en plaques",
+      "categoryId": 4,
+      "description": "Ghassoul minéral du Moyen Atlas pour masques visage purifiants et soins capillaires volumateurs.",
+      "prix": 6500,
+      "stock": 40,
+      "note": 4.5,
+      "nbAvis": 46,
+      "images": [
+        "https://picsum.photos/seed/shoplite-33a/600/600"
+      ],
+      "creeLe": "2026-08-03"
+    },
+    {
+      "id": 34,
+      "titre": "Huile de pépins de figue de Barbarie",
+      "categoryId": 4,
+      "description": "Élixir précieux anti-âge concentré en vitamine E naturelle. Flacon pompe 30 ml verre opaque.",
+      "prix": 39000,
+      "stock": 7,
+      "note": 4.9,
+      "nbAvis": 39,
+      "images": [
+        "https://picsum.photos/seed/shoplite-34a/600/600"
+      ],
+      "creeLe": "2026-11-20"
+    },
+    {
+      "id": 35,
+      "titre": "Masque visage au nîla bleu",
+      "categoryId": 4,
+      "description": "Masque crémeux illuminateur formulé à base de poudre de nîla authentique du Sahara et d'aloe vera.",
+      "prix": 14000,
+      "stock": 3,
+      "note": 4.6,
+      "nbAvis": 31,
+      "images": [
+        "https://picsum.photos/seed/shoplite-35a/600/600"
+      ],
+      "creeLe": "2026-10-25"
+    },
+    {
+      "id": 36,
+      "titre": "Baume à lèvres miel et fleur d'oranger",
+      "categoryId": 4,
+      "description": "Baume nourrissant à la cire d'abeille, beurre de karité et essence naturelle de fleur d'oranger.",
+      "prix": 5500,
+      "stock": 50,
+      "note": 4.4,
+      "nbAvis": 24,
+      "images": [
+        "https://picsum.photos/seed/shoplite-36a/600/600"
+      ],
+      "creeLe": "2026-09-12"
+    },
+    {
+      "id": 37,
+      "titre": "Coffret hammam traditionnel complet",
+      "categoryId": 4,
+      "description": "Coffret cadeau contenant savon noir eucalyptus, gant kessa artisanal, ghassoul et eau de rose 100 ml.",
+      "prix": 28000,
+      "stock": 8,
+      "note": 4.8,
+      "nbAvis": 49,
+      "images": [
+        "https://picsum.photos/seed/shoplite-37a/600/600"
+      ],
+      "creeLe": "2026-11-04"
+    },
+    {
+      "id": 38,
+      "titre": "Savon solide lait de chèvre & avoine",
+      "categoryId": 4,
+      "description": "Savon saponifié à froid ultra-doux pour peaux sensibles, sans parfum synthétique ni colorant.",
+      "prix": 6000,
+      "stock": 32,
+      "note": 4.3,
+      "nbAvis": 20,
+      "images": [
+        "https://picsum.photos/seed/shoplite-38a/600/600"
+      ],
+      "creeLe": "2026-07-28"
+    },
+    {
+      "id": 39,
+      "titre": "Sérum capillaire ricin et romarin",
+      "categoryId": 4,
+      "description": "Synergie fortifiante pour stimuler la pousse et apporter brillance naturelle aux cheveux secs.",
+      "prix": 15500,
+      "stock": 13,
+      "note": 4.5,
+      "nbAvis": 27,
+      "images": [
+        "https://picsum.photos/seed/shoplite-39a/600/600"
+      ],
+      "creeLe": "2026-09-27"
+    },
+    {
+      "id": 40,
+      "titre": "Crème corps beurre d'amande & ambre",
+      "categoryId": 4,
+      "description": "Crème fouettée fondante délicatement parfumée à l'ambre chaud et à l'amande douce de Tafraout.",
+      "prix": 16500,
+      "stock": 10,
+      "note": 4.6,
+      "nbAvis": 18,
+      "images": [
+        "https://picsum.photos/seed/shoplite-40a/600/600"
+      ],
+      "creeLe": "2026-10-18"
+    },
+    {
+      "id": 41,
+      "titre": "Plat à couscous artisanal 36 cm",
+      "categoryId": 2,
+      "description": "Grand plat creux en céramique peinte à la main, parfait pour le service convivial du couscous familial.",
+      "prix": 41000,
+      "stock": 4,
+      "note": 4.7,
+      "nbAvis": 25,
+      "images": [
+        "https://picsum.photos/seed/shoplite-41a/600/600"
+      ],
+      "creeLe": "2026-11-22"
+    },
+    {
+      "id": 42,
+      "titre": "Pochettes assorties en cuir souple",
+      "categoryId": 1,
+      "description": "Lot de 2 pochettes plates zippées en cuir coloré naturel pour ranger papiers, clés et accessoires.",
+      "prix": 14000,
+      "stock": 16,
+      "note": 4.2,
+      "nbAvis": 14,
+      "images": [
+        "https://picsum.photos/seed/shoplite-42a/600/600"
+      ],
+      "creeLe": "2026-09-05"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "nom": "Admin",
+      "email": "admin@shoplite.ma",
+      "password": "admin1234",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "nom": "Salma",
+      "email": "salma@exemple.ma",
+      "password": "client1234",
+      "role": "client"
+    }
+  ],
+  "promos": [
+    { "id": 1, "code": "ETUDIANT10", "pourcentage": 10, "actif": true },
+    { "id": 2, "code": "SOLDES30", "pourcentage": 30, "actif": false }
+  ],
+  "orders": []
+}
